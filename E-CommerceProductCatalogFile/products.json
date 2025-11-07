@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 299,
+        "category": "Electronics",
+        "description": "High-quality wireless headphones with noise cancellation.",
+        "image": "Images/WirelessHeadphone.avif"
+    },
+    {
+        "id": 2,
+        "name": "Smart Watch",
+        "price": 499,
+        "category": "Accessories",
+        "description": "Fitness tracking smart watch with heart rate monitor.",
+        "image": "Images/SmartWatch.avif"
+    },
+    {
+        "id": 3,
+        "name": "Bluetooth Speaker",
+        "price": 199,
+        "category": "Electronics",
+        "description": "Portable Bluetooth speaker with powerful sound.",
+        "image": "Images/BluetoothSpeaker.webp"
+    },
+    {
+        "id": 4,
+        "name": "Running Shoes",
+        "price": 650,
+        "category": "Fashion",
+        "description": "Comfortable and durable running shoes.",
+        "image": "Images/RunningShoes.avif"
+    }
+]
